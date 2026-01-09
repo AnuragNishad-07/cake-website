@@ -1,0 +1,166 @@
+ 
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .navbar {
+        background-color: black;
+        border-radius: 15px;
+      }
+      ul {
+        display: flex;
+        flex-direction: row;
+        margin-left: 15px;
+      }
+      li a {
+        text-decoration: none;
+        color: aliceblue;
+        font-size: 17px;
+      }
+      li {
+        list-style: none;
+        padding: 17px 18px;
+        margin: 3px;
+      }
+      @media screen and (max-width: 500px) {
+        ul {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+       @media screen and (max-width: 500px) {
+        .lastp {
+          display: none;
+          
+        }
+      }
+    
+      
+      h1 {
+        /* color: aliceblue; */
+        text-align: center;
+        /* margin-top: 3px; */
+        padding-top: 10px;
+      }
+
+      .container {
+        background-image: url("cake.jpg");
+        background-size: cover; /* Fill container */
+        background-position: center; /* Center image */
+        background-repeat: no-repeat;
+        height: 75vh;
+        width: 100vw;
+        /* opacity: 0.5; */
+        z-index: 1;
+      }
+      .detail {
+        padding: 40px;
+        height:auto;
+        
+        
+      }
+      .detail p {
+        width: auto;
+        font-size: 18px;
+      }
+      .box{
+        background-color: #e5d4cc;
+       
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        justify-content: space-evenly;
+        
+      }
+      .boxcard{
+        height: 300px;
+        width: 300px;
+        background-color: #fff;
+        margin-top: 16px;
+        text-align: center;
+        align-content: center;
+        border-radius: 8px;
+       
+      }
+      #card{
+        background-image: url("cake2.jpg");
+         background-size: cover; /* Fill container */
+        background-position: center; /* Center image */
+        background-repeat: no-repeat;
+      }
+      #card1{
+        background-image: url("cake3.avif");
+         background-size: cover; /* Fill container */
+        background-position: center; /* Center image */
+        background-repeat: no-repeat;
+        
+      }
+      #card2{
+        background-image: url("cake4.avif");
+         background-size: cover; /* Fill container */
+        background-position: center; /* Center image */
+        background-repeat: no-repeat;
+           
+      }
+       .boxfirst{
+        background-color: #e5d4cc;
+       }
+      .boxfirst h1{
+        text-align: center;
+      }
+      .btnover{
+        
+           display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+      }
+      .btn{
+        padding: 3px 5px;
+        font-size: 17px;
+        cursor: pointer;
+        border: 2px solid black;
+        border-radius: 5px;
+        background-color: rgb(169, 79, 79);
+        color: rgb(0, 0, 0);
+        margin: 20px 14px;
+      }
+      .footer{
+        background-color: black;
+        color: aliceblue;
+        text-align: center;
+        align-items: center;
+        font-size: 16px;
+        /* margin: 12px; */
+        padding: 12px;
+      }
+      .myform{
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+        align-items: center;
+        height: 80vh;
+      }
+      .myInput{
+        width: 50vh;
+        margin: 16px;
+    padding: 13px 20px;
+        border: 2px solid black;
+        border-radius: 8px;
+        font-size: 18px;
+
+      }
+      .btn1{
+        padding: 14px 30px;
+        border: 2px solid black;
+    margin: 11px 0px;
+       background-color: #ca2222ab;
+    color: #ffffff;
+    border-radius: 29px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+      }
